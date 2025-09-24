@@ -1,0 +1,14 @@
+{
+  "name": "formsubmission",
+  "version": "1.0.0",
+  "description": "customer form handling website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "emma",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
